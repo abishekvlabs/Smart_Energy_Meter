@@ -17,3 +17,12 @@
 - [Technical](https://docs.openenergymonitor.org/emontx3/technical.html)
 
 This documentation can also be viewed on github directly [here](docs).
+
+# 👨‍💻 Author
+
+**ABISHEK V**
+
+B.Tech Artificial Intelligence & Data Science
+
+Aspiring Business Analyst And IoT engineer
+
